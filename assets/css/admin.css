@@ -1,0 +1,125 @@
+﻿/**
+ * PostGlide – Responsive Post Slider - Admin Styles
+ *
+ * @package PostGlide_Responsive_Post_Slider
+ */
+
+.pgld-form-wrapper {
+	max-width: 1200px;
+}
+
+.pgld-form-section {
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	margin: 20px 0;
+	padding: 20px;
+}
+
+.pgld-form-section h2 {
+	margin-top: 0;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #eee;
+}
+
+.pgld-empty-state {
+	text-align: center;
+	padding: 60px 20px;
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.pgld-empty-state p {
+	font-size: 16px;
+	margin-bottom: 20px;
+}
+
+.pgld-copy-shortcode {
+	margin-left: 10px;
+}
+
+.pgld-delete-slider {
+	color: #b32d2e;
+}
+
+.pgld-delete-slider:hover {
+	color: #dc3232;
+}
+
+/* Meta layout: settings + preview side by side */
+.pgld-meta-layout {
+	display: flex;
+	gap: 24px;
+	align-items: flex-start;
+}
+
+.pgld-meta-left {
+	flex: 0 0 55%;
+	max-width: 55%;
+}
+
+.pgld-meta-right {
+	flex: 0 0 45%;
+	max-width: 45%;
+}
+
+.pgld-preview-inner {
+	background: #fff;
+	border: 1px solid #ccd0d4;
+	padding: 12px;
+	min-height: 160px;
+	overflow: auto;
+}
+
+/* Select2 Styles */
+.pgld-select2 {
+	min-width: 300px;
+}
+
+.select2-container--default .select2-selection--multiple {
+	border-color: #8c8f94;
+	min-height: 30px;
+}
+
+.select2-container--default .select2-selection--multiple .select2-selection__choice {
+	background-color: #0073aa;
+	border-color: #0073aa;
+	color: #fff;
+	padding: 2px 8px;
+	margin: 2px;
+}
+
+/* Image list for image source sliders */
+.pgld-image-list {
+	margin-top: 10px;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.pgld-image-list li {
+	border: 1px solid #ccd0d4;
+	padding: 2px;
+	background: #fff;
+}
+
+.pgld-image-list img {
+	display: block;
+	max-width: 80px;
+	height: auto;
+}
+
+/* Adjust proportions: 30% settings, 70% preview */
+.pgld-meta-left {
+	flex: 0 0 30%;
+	max-width: 30%;
+}
+
+.pgld-meta-right {
+	flex: 0 0 70%;
+	max-width: 70%;
+}
+

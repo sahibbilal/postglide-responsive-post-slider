@@ -1,0 +1,87 @@
+/**
+ * PostGlide – Responsive Post Slider - Block Editor Styles
+ *
+ * @package PostGlide_Responsive_Post_Slider
+ */
+
+.pgld-block-editor-preview {
+	padding: 20px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	margin: 20px 0;
+}
+
+.pgld-block-preview-content {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+}
+
+.pgld-preview-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #e0e0e0;
+	font-size: 16px;
+}
+
+.pgld-preview-badge {
+	background: #0073aa;
+	color: #fff;
+	padding: 4px 12px;
+	border-radius: 12px;
+	font-size: 12px;
+	font-weight: normal;
+}
+
+.pgld-preview-info {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 10px;
+	font-size: 13px;
+	color: #50575e;
+}
+
+.pgld-preview-info div {
+	padding: 5px 0;
+}
+
+.pgld-preview-note {
+	padding: 10px;
+	background: #f0f6fc;
+	border-left: 4px solid #0073aa;
+	color: #0073aa;
+	font-size: 12px;
+	font-style: italic;
+}
+
+.wp-block-postglide-responsive-post-slider-post-slider {
+	margin: 20px 0;
+}
+
+.pgld-preview-loading {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 40px;
+	color: #50575e;
+}
+
+.pgld-preview-error {
+	padding: 20px;
+	background: #fff3cd;
+	border: 1px solid #ffc107;
+	border-radius: 4px;
+	color: #856404;
+}
+
+.pgld-preview-content {
+	min-height: 100px;
+}
+
+.pgld-preview-content .pgld-slider-wrapper {
+	margin: 0;
+}
+
